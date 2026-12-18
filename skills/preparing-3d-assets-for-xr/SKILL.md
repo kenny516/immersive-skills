@@ -8,7 +8,9 @@ description: Use when creating, exporting, importing, converting or optimising 3
 In XR a model is seen at real size, from up close, in stereo, at 72 to 90
 frames per second on a mobile GPU. An asset that looks fine in a desktop viewer
 can be 100 times too big, face the wrong way or ruin the frame rate. This skill
-is the pipeline from the modelling tool to the engine.
+is the pipeline from the modelling tool to the engine. For where assets come
+from, see `sourcing-and-creating-xr-assets`; for how their materials should
+look, see `texturing-xr-materials`.
 
 ## Step 1: Pick the exchange format
 

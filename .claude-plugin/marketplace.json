@@ -9,8 +9,8 @@
     {
       "name": "immersive-skills",
       "source": "./",
-      "description": "Research-backed AR, VR and mixed reality skills for Claude Code: Unity, WebXR, Godot, Unreal, 3D assets, comfort, accessibility, performance and delivery",
-      "version": "0.1.0",
+      "description": "Research-backed AR, VR and mixed reality skills for Claude Code: Unity, WebXR, Godot, Unreal, 3D assets, materials, lighting, environment art, comfort, accessibility, performance and delivery",
+      "version": "0.2.0",
       "author": {
         "name": "kenny516"
       }

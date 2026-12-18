@@ -39,6 +39,10 @@ use the folder path instead of `kenny516/immersive-skills`.
 | `setting-up-webxr` | Browser VR or AR with React Three Fiber and `@react-three/xr`, three.js or A-Frame; HTTPS and Quest debugging. |
 | `building-xr-with-godot-or-unreal` | Godot 4 or Unreal Engine 5 with OpenXR, including Android headset export. |
 | `preparing-3d-assets-for-xr` | Modelling, exporting and optimising assets: glTF/GLB, FBX, scale, budgets, Draco, meshopt, KTX2. |
+| `sourcing-and-creating-xr-assets` | Deciding to model, buy, download, scan or generate each asset; CC0 libraries and licences; AI output clean-up. |
+| `texturing-xr-materials` | Materials that look right: PBR value ranges, texel density, channel packing, colour space, ASTC and KTX2. |
+| `lighting-xr-scenes` | Baked lightmaps, light and reflection probes, WebXR image-based lighting, AR light estimation, passthrough light. |
+| `building-xr-environments` | A whole world or room: art direction, style guide, blockout at real scale, modular kits, trim sheets, comfort. |
 | `designing-xr-interactions` | Grab, ray, buttons, world-space UI, text size, hands, feedback. |
 | `keeping-vr-comfortable` | Anything moves the camera or the player: teleport, turning, vignettes, seated play. |
 | `designing-for-accessibility-in-xr` | Seated and one-handed play, captions, contrast, motion sensitivity. |
@@ -61,6 +65,8 @@ Ask Claude in plain words. For example:
 - "Add tap-to-place on detected planes to my AR Foundation app."
 - "My React Three Fiber scene shows no Enter VR button on the Quest browser."
 - "This Blender model is huge and the wrong way up in Unity. Fix the export."
+- "My VR room looks flat and cheap. Make it look good without killing the frame rate."
+- "Where can I get free textures and props I'm allowed to use, and how do I make them match?"
 - "The game stutters on the headset. Find out why."
 - "Add teleport and snap turn, and make it comfortable for people prone to motion sickness."
 - "I don't have a headset at home. How do I test this?"

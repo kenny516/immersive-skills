@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "immersive-skills",
   "displayName": "Immersive Skills",
-  "version": "0.1.0",
-  "description": "Research-backed skills that help Claude build AR, VR and mixed reality projects end to end: framing, stack choice, Unity (OpenXR, XR Interaction Toolkit, AR Foundation), WebXR, Godot and Unreal setup, 3D asset pipeline, interactions, VR comfort, accessibility, performance, testing without a headset, tool integrations and delivery. Every recommendation cites an official source.",
+  "version": "0.2.0",
+  "description": "Research-backed skills that help Claude build AR, VR and mixed reality projects end to end: framing, stack choice, Unity (OpenXR, XR Interaction Toolkit, AR Foundation), WebXR, Godot and Unreal setup, 3D asset pipeline, sourcing assets, PBR materials, lighting, environment art, interactions, VR comfort, accessibility, performance, testing without a headset, tool integrations and delivery. Every recommendation cites an official source.",
   "author": {
     "name": "kenny516",
     "url": "https://github.com/kenny516"
@@ -28,6 +28,10 @@
     "unreal",
     "gltf",
     "blender",
-    "accessibility"
+    "accessibility",
+    "pbr",
+    "lighting",
+    "environment-art",
+    "3d-assets"
   ]
 }

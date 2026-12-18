@@ -44,8 +44,12 @@ Short steps, tables and checklists. Under 500 lines.
 
 ```bash
 python3 scripts/check-skills.py .
+python3 scripts/build-references.py .   # rebuilds docs/REFERENCES.md from the skills
 claude plugin validate .
 ```
+
+`build-references.py` keeps the "Open points" section of `docs/REFERENCES.md` as it is,
+so add anything you could not confirm there by hand.
 
 Then try it for real: add your local copy as a marketplace, install the plugin and ask
 Claude a question your change should answer.

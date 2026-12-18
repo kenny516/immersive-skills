@@ -31,6 +31,10 @@ comfort problems come from.
 | Browser experience (WebXR, three.js, React Three Fiber, A-Frame) | `setting-up-webxr` |
 | Godot 4 or Unreal Engine 5 | `building-xr-with-godot-or-unreal` |
 | Models from Blender or elsewhere, glTF/FBX, scale, polycount, textures, compression | `preparing-3d-assets-for-xr` |
+| Getting assets: model, buy, download free, scan or generate; licences | `sourcing-and-creating-xr-assets` |
+| Materials and textures that look good: PBR values, texel density, compression | `texturing-xr-materials` |
+| Lighting: baked lightmaps, probes, reflections, AR light estimation, mood | `lighting-xr-scenes` |
+| A whole world, room or level: art direction, style guide, blockout, modular kits | `building-xr-environments` |
 | Grabbing, pointing, UI in 3D, text size, hands, placement, feedback | `designing-xr-interactions` |
 | Anything that moves the camera or the player in VR | `keeping-vr-comfortable` |
 | Seated, one-handed, captions, contrast, colour, motion sensitivity | `designing-for-accessibility-in-xr` |
@@ -39,8 +43,9 @@ comfort problems come from.
 | Live access to Unity or Blender from Claude (plugins, MCP servers) | `connecting-xr-tools` |
 | Handing in, demoing, recording, store submission, README | `delivering-an-xr-project` |
 
-Typical order for a new project: framing, stack, one setup skill; assets,
-interactions, comfort and accessibility while building; performance and
+Typical order for a new project: framing, stack, one setup skill; environment
+art direction and blockout early; assets, materials, lighting, interactions,
+comfort and accessibility while building; performance and
 testing throughout; delivery at the end.
 
 ## Rules that apply in every skill
