@@ -1,0 +1,33 @@
+#!/bin/sh
+# immersive-skills SessionStart hook.
+#
+# Stays silent unless the project Claude is working in looks like an XR
+# project, so the plugin costs nothing in sessions about anything else.
+# When it finds one, it prints a short plain-text note (SessionStart adds
+# plain stdout to Claude's context) pointing Claude at the entry skill.
+
+dir="${CLAUDE_PROJECT_DIR:-$PWD}"
+kind=""
+
+# Unity project with XR packages
+if [ -f "$dir/Packages/manifest.json" ] && \
+   grep -Eq '"com\.unity\.xr\.|"com\.meta\.xr\.|"com\.unity\.polyspatial' "$dir/Packages/manifest.json" 2>/dev/null; then
+  kind="Unity XR"
+fi
+
+# Web project with a WebXR library
+if [ -z "$kind" ] && [ -f "$dir/package.json" ] && \
+   grep -Eq '"(@react-three/xr|@pmndrs/xr|aframe|@iwer/[a-z-]+|iwer|@babylonjs/core|@needle-tools/engine)"' "$dir/package.json" 2>/dev/null; then
+  kind="WebXR"
+fi
+
+# Godot project with OpenXR enabled
+if [ -z "$kind" ] && [ -f "$dir/project.godot" ] && \
+   grep -Eq '^openxr/enabled[[:space:]]*=[[:space:]]*true' "$dir/project.godot" 2>/dev/null; then
+  kind="Godot XR"
+fi
+
+[ -n "$kind" ] || exit 0
+
+printf '%s\n' "This looks like a $kind project. The immersive-skills plugin is installed: before planning, building or debugging anything XR-related here, invoke the skill immersive-skills:using-immersive-skills with the Skill tool. It routes you to the right skill (framing, stack choice, Unity, WebXR, Godot or Unreal setup, 3D assets, interactions, VR comfort, accessibility, performance, testing without a headset, tool integrations, delivery)."
+exit 0
